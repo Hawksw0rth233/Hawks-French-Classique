@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Version>0.1.0</Version>
+    <AssemblyName>Hawks.Lebel.Client</AssemblyName>
+    <Game>$(SPTRoot)/EscapeFromTarkov_Data/Managed</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp" HintPath="$(Game)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Comfort" HintPath="$(Game)/Comfort.dll" Private="false" />
+    <Reference Include="Comfort.Unity" HintPath="$(Game)/Comfort.Unity.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(Game)/UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(Game)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="UnityEngine.PhysicsModule" HintPath="$(Game)/UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="UnityEngine.AnimationModule" HintPath="$(Game)/UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="Assembly-CSharp-firstpass" HintPath="$(Game)/Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="ItemComponent.Types" HintPath="$(Game)/ItemComponent.Types.dll" Private="false" />
+    <Reference Include="Sirenix.Serialization" HintPath="$(Game)/Sirenix.Serialization.dll" Private="false" />
+    <Reference Include="Sirenix.OdinInspector.Attributes" HintPath="$(Game)/Sirenix.OdinInspector.Attributes.dll" Private="false" />
+    <Reference Include="Sirenix.Utilities" HintPath="$(Game)/Sirenix.Utilities.dll" Private="false" />
+    <Reference Include="BepInEx" HintPath="$(SPTRoot)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(SPTRoot)/BepInEx/core/0Harmony.dll" Private="false" />
+  </ItemGroup>
+</Project>

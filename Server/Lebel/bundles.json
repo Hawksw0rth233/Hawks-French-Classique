@@ -1,0 +1,121 @@
+{
+  "manifest": [
+    {
+      "key": "weapon_hawks_lebel_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/mosin.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mosin/instr/mosin_round_load_snd",
+        "assets/content/audio/weapons/mr133.bundle",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/audio/weapons/sv98.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/mosin/client_assets.bundle",
+        "assets/content/weapons/mosin/textures/client_assets.bundle",
+        "assets/content/weapons/mosin/weapon_izhmash_mosin_rifle_762x54_container.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "hawks_lebel_assets.bundle",
+        "hawks_lebel_fire.bundle",
+        "hawks_lebel_textures.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "barrel_hawks_lebel.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "bayonet_hawks_lebel.bundle"
+      ]
+    },
+    {
+      "key": "mag_hawks_lebel_8.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "bayonet_hawks_lebel.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_lebel_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/mosin/textures/client_assets.bundle",
+        "cubemaps",
+        "hawks_lebel_textures.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_lebel_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "hawks_lebel_fire.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "scope_hawks_lebel.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/opticsight/opticsightsmasks.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rosalie_assets.bundle",
+      "dependencyKeys": [
+        "hawks_rosalie_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rosalie_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "weapon_hawks_rosalie_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/weapons/knife_bayonet.bundle",
+        "hawks_rosalie_assets.bundle",
+        "hawks_rosalie_textures.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/fulcrum/client_assets.bundle",
+        "assets/content/weapons/fulcrum/textures/client_assets.bundle",
+        "assets/content/weapons/fulcrum/weapon_extrema_ratio_fulcrum_container.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "cubemaps",
+        "defaultmaterial",
+        "shaders"
+      ]
+    }
+  ]
+}

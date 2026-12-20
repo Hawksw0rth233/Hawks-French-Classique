@@ -1,0 +1,91 @@
+{
+  "manifest": [
+    {
+      "key": "weapon_hawks_rsc1917_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/ash12.bundle",
+        "assets/content/audio/banks/mosin.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/aps/instrumental.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mosin/instr/mosin_round_load_snd",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/audio/weapons/sv98.bundle",
+        "assets/content/prefabs/muzzleflash_base.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/avt40/client_assets.bundle",
+        "assets/content/weapons/avt40/textures/client_assets.bundle",
+        "assets/content/weapons/avt40/weapon_toz_svt_40_762x54r_container.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "hawks_rsc1917_assets.bundle",
+        "hawks_rsc1917_controller.bundle",
+        "hawks_rsc1917_fire.bundle",
+        "hawks_rsc1917_textures.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rsc1917_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/avt40/textures/client_assets.bundle",
+        "cubemaps",
+        "hawks_rsc1917_textures.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rsc1917_controller.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/ash12.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/aps/instrumental.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mosin/instr/mosin_round_load_snd",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/audio/weapons/sv98.bundle",
+        "assets/content/prefabs/muzzleflash_base.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/avt40/client_assets.bundle",
+        "assets/content/weapons/avt40/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "hawks_rsc1917_assets.bundle",
+        "hawks_rsc1917_textures.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rsc1917_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "mag_hawks_rsc1917_5.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "hawks_rsc1917_fire.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    }
+  ]
+}
